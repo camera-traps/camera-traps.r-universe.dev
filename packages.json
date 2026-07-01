@@ -1,0 +1,22 @@
+[
+  {
+    "package": "camtrapdp",
+    "url": "https://github.com/inbo/camtrapdp"
+  },
+  {
+    "package": "camtraptor",
+    "url": "https://github.com/inbo/camtraptor"
+  },
+  {
+    "package": "camtrapR",
+    "url": "https://github.com/jniedballa/camtrapR"
+  },
+  {
+    "package": "camtrapDensity",
+    "url": "https://github.com/MarcusRowcliffe/camtrapDensity"
+  },
+  {
+    "package": "camtrapReport",
+    "url": "https://github.com/spatialecology/camtrapReport"
+  }
+]
