@@ -18,5 +18,9 @@
   {
     "package": "camtrapReport",
     "url": "https://github.com/spatialecology/camtrapReport"
+  },
+  {
+    "package": "R2camtrapdp",
+    "url": "https://github.com/kfukasawa37/R2camtrapdp"
   }
 ]
